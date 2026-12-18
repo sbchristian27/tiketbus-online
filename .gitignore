@@ -1,0 +1,15 @@
+# Jangan upload password database asli
+config/koneksi.php
+
+# Jangan upload file export database mentah, kecuali schema.sql
+*.sql
+!database/schema.sql
+
+# Jangan upload gambar di folder uploads, tapi tetap simpan .htaccess
+uploads/*
+!uploads/.htaccess
+
+# File sampah bawaan Windows / macOS / VS Code
+.DS_Store
+Thumbs.db
+.vscode/
